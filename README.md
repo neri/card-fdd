@@ -10,7 +10,7 @@ Tested on the Cardputer v1.1 and the Cardputer-Adv. The firmware detects the mod
 2. Build and flash (see below).
 3. Connect to the PC, press `Tab`, pick an image, and press `Enter`.
 
-To copy images onto the card without removing it, use SD reader mode: press `Ctrl+Alt+S`, and the device restarts and appears on the PC as a removable disk containing the whole card. Eject it on the PC, then press `Esc` (or `` ` ``) to restart into floppy mode. FAT32 with large clusters (32 KB, for example) makes the PC mount the card much faster in this mode.
+To copy images onto the card without removing it, use SD reader mode: press `Ctrl+Alt+S`, and the device restarts and appears on the PC as a removable disk containing the whole card. Eject it on the PC, then press `Esc` (or `` ` ``) to restart into floppy mode. FAT32 with large clusters (32 KB, for example) makes the PC mount the card much faster in this mode. SD reader mode is a convenience for card maintenance and is much slower than a typical USB card reader (about 470 KB/s read, 300 KB/s write; the ESP32-S3 has Full Speed USB only), so use a real card reader for large transfers.
 
 ## Keys
 
